@@ -32,7 +32,7 @@ A clean, responsive login page with background image and modern UI elements.
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/khdxsohee/modern-login-ui.git
+   git clone https://github.com/farhan-swe/modern-login-ui.git
 Open the login.html file in your browser:
 
 bash
